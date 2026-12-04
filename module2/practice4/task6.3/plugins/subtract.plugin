@@ -1,0 +1,5 @@
+operator=-
+name=Вычитание
+library=subtract.so
+precedence=10
+associativity=left

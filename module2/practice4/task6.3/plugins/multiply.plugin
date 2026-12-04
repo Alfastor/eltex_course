@@ -1,0 +1,5 @@
+operator=*
+name=Умножение
+library=multiply.so
+precedence=20
+associativity=left

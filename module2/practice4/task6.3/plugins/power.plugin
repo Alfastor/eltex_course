@@ -1,0 +1,5 @@
+operator=^
+name=Возведение в степень
+library=power.so
+precedence=30
+associativity=right

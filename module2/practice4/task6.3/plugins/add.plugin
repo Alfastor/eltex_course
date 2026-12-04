@@ -1,0 +1,6 @@
+# Operation plugin metadata. The shared library stays unloaded during scanning.
+operator=+
+name=Сложение
+library=add.so
+precedence=10
+associativity=left

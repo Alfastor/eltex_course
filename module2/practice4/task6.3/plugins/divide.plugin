@@ -1,0 +1,5 @@
+operator=/
+name=Деление
+library=divide.so
+precedence=20
+associativity=left
