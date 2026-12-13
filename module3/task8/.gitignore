@@ -1,0 +1,55 @@
+
+# Объектные файлы
+*.o
+*.a
+*.so
+*.so.*
+*.lo
+
+# Исполняемые файлы
+udp_sniffer
+unit_test
+unit_tests
+*.out
+*.exe
+
+# Результаты сборки
+build/
+bin/
+obj/
+dist/
+
+# Результаты тестирования
+*.gcda
+*.gcno
+*.gcov
+coverage/
+test-results/
+
+# Захваченные сетевые пакеты
+*.pcap
+*.pcapng
+*.cap
+
+# Логи и результаты захвата
+*.log
+task6_capture.txt
+dns_capture.txt
+capture_*.txt
+
+# Core dumps
+core
+core.*
+
+# Временные файлы редакторов
+*~
+*.swp
+*.swo
+*.tmp
+*.bak
+.vscode/
+.idea/
+
+# Системный мусор
+.DS_Store
+Thumbs.db
